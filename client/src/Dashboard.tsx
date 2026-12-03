@@ -39,6 +39,7 @@ export default function Dashboard({ tick, onOpen, me }: { tick: number; onOpen: 
       ? 'Semua data booking sudah lengkap.'
       : `${st.kuning + st.merah} dari ${total} kartu datanya belum lengkap.`
 
+
   // customer yang diam 3 hari atau lebih, kecuali di list selesai atau board tanpa auto follow up
   const due: any[] = board && !board.no_follow
     ? board.lists

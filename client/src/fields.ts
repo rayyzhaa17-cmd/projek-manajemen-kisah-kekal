@@ -80,6 +80,8 @@ export const BRIEF_OPTS: [string, string][] = [
   ['addon_banner', 'Add on X banner'],
   ['addon_qr', 'Add on kartu code QR'],
   ['collab', 'Collab'],
+  ['free', 'Free'],
+  ['luar_negeri', 'Luar Negeri'],
 ]
 
 // opsi yang dicentang, urutan mengikuti daftar. Cetak sendiri ikut field cetak (Ya)
